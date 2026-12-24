@@ -1,0 +1,12 @@
+{
+  "listen_host": "127.0.24.1",
+  "listen_port": 443,
+  "follow_system_proxy": true,
+  "fallback_proxy": "http://127.0.0.1:7897",
+  "domains": [
+    "www.googleapis.com",
+    "accounts.google.com",
+    "robinfrontend-pa.googleapis.com",
+    "oauth2.googleapis.com"
+  ]
+}
